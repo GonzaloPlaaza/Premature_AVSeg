@@ -1,0 +1,101 @@
+name,patient_id,fold
+13 (Full),full-0013,4
+21 (Full),full-0021,1
+24 (Full),full-0024,4
+24-second-OS-posterior,full-0024,4
+30 (Full),full-0030,2
+32 (Full),full-0032,3
+33 (Full),full-0033,2
+4 (Full),full-0004,4
+5 (Full),full-0005,2
+8 (Full),full-0008,1
+RCOL-0024-2-OS-posterior,rcol-0024,2
+beau-0008-1-OS-posterior,beau-0008,3
+beau-0061-4-OS-posterior,beau-0061,5
+corn-0018-3-od-posterior,corn-0018,4
+corn-0018-3-os-posterior,corn-0018,4
+corn-0025-2-os,corn-0025,4
+miam--0027-2-od,miam-0027,5
+miam-0001-2-os,miam-0001,2
+miam-0011-2-od,miam-0011,5
+miam-0012-2-od,miam-0012,3
+miam-0014-3-os,miam-0014,3
+miam-0018-4-os,miam-0018,3
+miam-0018-5-od,miam-0018,3
+ohsu-0001-4-od-posterior2,ohsu-0001,3
+ohsu-0001-6-OD-posterior,ohsu-0001,3
+ohsu-0001-6-os-posterior2,ohsu-0001,3
+ohsu-0002-2-od-posterior2,ohsu-0002,3
+ohsu-0002-3-os-posterior2,ohsu-0002,3
+ohsu-0006-2-OS-posterior,ohsu-0006,5
+ohsu-0008-3-OS-posterior2,ohsu-0008,3
+ohsu-0010-3-OD-posterior2,ohsu-0010,2
+ohsu-0011-1-OD-posterior,ohsu-0011,3
+ohsu-0011-2-OS-posterior,ohsu-0011,3
+ohsu-0015-cw-1st-OS-posterior,ohsu-0015,3
+ohsu-0017-nh-2nd-OD-posterior2,ohsu-0017,1
+ohsu-0020-gl-5th-OD-posterior,ohsu-0020,1
+ohsu-0021-cl-2nd-OD-posterior,ohsu-0021,5
+ohsu-0024-1-OS-posterior,ohsu-0024,3
+ohsu-0029-ps-2nd-OD-posterior,ohsu-0029,3
+ohsu-0030-ks-3rd-OS-posterior,ohsu-0030,1
+ohsu-0031-cc-3rd-OS-posterior,ohsu-0031,2
+ohsu-0032-jv-3rd-OD-posterior,ohsu-0032,4
+ohsu-0034-8-od-posterior2,ohsu-0034,1
+ohsu-0038-eh-1st-OD-posterior,ohsu-0038,1
+ohsu-0038-eh-2nd-OD-posterior,ohsu-0038,1
+ohsu-0039-xm-1st-OD-posterior,ohsu-0039,5
+ohsu-0039-xm-2nd-OS-posterior,ohsu-0039,5
+ohsu-0040-tm-1st-OD-posterior,ohsu-0040,4
+ohsu-0040-tm-1st-OS-posterior,ohsu-0040,4
+ohsu-0041-am-1st-OD-posterior,ohsu-0041,5
+ohsu-0041-am-1st-OS-posterior,ohsu-0041,5
+ohsu-0043-aw-6th-OS-posterior,ohsu-0043,2
+ohsu-0044-5-OS-posterior2,ohsu-0044,3
+ohsu-0046-vv-1st-OS-posterior,ohsu-0046,1
+ohsu-0046-vv-2nd-OD-posterior,ohsu-0046,1
+ohsu-0049-10-os,ohsu-0049,2
+ohsu-0049-12-od,ohsu-0049,2
+ohsu-0049-nv-14-OS-posterior2,ohsu-0049,2
+ohsu-0053-js-2nd-OS-posterior,ohsu-0053,5
+ohsu-0054-4-os,ohsu-0054,4
+ohsu-0054-5-os,ohsu-0054,4
+ohsu-0057-5-os,ohsu-0057,1
+ohsu-0058-5-OD-posterior,ohsu-0058,5
+ohsu-0058-5-OD-posterior2,ohsu-0058,5
+ohsu-0058-5-OS-posterior2,ohsu-0058,5
+ohsu-0060-2-OD-posterior,ohsu-0060,1
+ohsu-0060-3-OS-posterior,ohsu-0060,1
+ohsu-0063-1-OS-posterior,ohsu-0063,1
+ohsu-0063-2-OD-posterior,ohsu-0063,1
+ohsu-0063-3-OS-posterior,ohsu-0063,1
+ohsu-0065-1-OD-posterior,ohsu-0065,4
+ohsu-0065-1-OS-posterior,ohsu-0065,4
+ohsu-0066-kg-5th-OS-posterior,ohsu-0066,2
+ohsu-0070-7-OS-posterior,ohsu-0070,5
+ohsu-0072-2-OD-posterior,ohsu-0072,2
+ohsu-0072-2-OS-posterior,ohsu-0072,2
+ohsu-0073-1-OD-posterior,ohsu-0073,2
+ohsu-0073-2-OS-posterior,ohsu-0073,2
+ohsu-0076-6-OD-posterior,ohsu-0076,2
+ohsu-0078-1-OS-posterior,ohsu-0078,4
+ohsu-0079-3-OS-posterior,ohsu-0079,2
+ohsu-0082-2-OS-posterior,ohsu-0082,1
+ohsu-0083-2-OD-posterior,ohsu-0083,5
+ohsu-0083-2-OS-posterior,ohsu-0083,5
+ohsu-0084-7-OS-posterior,ohsu-0084,3
+ohsu-0085-2-OD-posterior,ohsu-0085,5
+ohsu-0087-4-OS-posterior,ohsu-0087,4
+ohsu-0096-1-OS-posterior,ohsu-0096,1
+ohsu-0103-2-OS-posterior,ohsu-0103,3
+ohsu-0104-8-OS-posterior,ohsu-0104,4
+ohsu-0109-1-OD-posterior,ohsu-0109,5
+ohsu-0117-1-OD-posterior,ohsu-0117,1
+ohsu-0118-10-OD-posterior,ohsu-0118,4
+ohsu-0119-1-OD-posterior,ohsu-0119,2
+ohsu-0123-4-OS-posterior,ohsu-0123,4
+ohsu-0124-6-OD-posterior,ohsu-0124,5
+ohsu-0124-6-OS-posterior,ohsu-0124,5
+ohsu-0135-7-OS-posterior,ohsu-0135,4
+rcol-0024-2 OD-posterior,rcol-0024,2
+rcor-0005-1-os-posterior,rcor-0005,1

@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software or the annotations, please cite it as below, and also cite the i-ROP dataset."
+type: software
+title: "A retinal artery-vein segmentation model for retinopathy of prematurity"
+authors:
+  - family-names: "Plaza"
+    given-names: "Gonzalo"
+    affiliation: "Universitat Pompeu Fabra, Barcelona, Spain; Hospital Sant Joan de Déu, Barcelona, Spain"
+  - family-names: "Serra-Castanera"
+    given-names: "Alicia"
+    affiliation: "Hospital Sant Joan de Déu, Barcelona, Spain"
+  - family-names: "Ayet"
+    given-names: "Isabel"
+    affiliation: "Hospital Sant Joan de Déu, Barcelona, Spain"
+  - family-names: "Morales-Ballús"
+    given-names: "Marta"
+    affiliation: "Hospital Sant Joan de Déu, Barcelona, Spain"
+  - family-names: "Sanchez"
+    given-names: "Maria"
+    affiliation: "Universitat Pompeu Fabra, Barcelona, Spain; Hospital Sant Joan de Déu, Barcelona, Spain"
+  - family-names: "Mata"
+    given-names: "Christian"
+    affiliation: "Hospital Sant Joan de Déu, Barcelona, Spain"
+  - family-names: "Valls-Esteve"
+    given-names: "Arnau"
+    affiliation: "Hospital Sant Joan de Déu, Barcelona, Spain"
+  - family-names: "Camara"
+    given-names: "Oscar"
+    affiliation: "Universitat Pompeu Fabra, Barcelona, Spain"
+  - family-names: "Galdran"
+    given-names: "Adrian"
+    affiliation: "CIC biomaGUNE, Basque Research and Technology Alliance (BRTA), Donostia-San Sebastián, Spain; Ikerbasque, Basque Foundation for Science, Bilbao, Spain"
+repository-code: "https://github.com/GonzaloPlaaza/Premature_AVSeg"
+license: MIT
+# TODO: after the first tagged release add the Zenodo DOI:  doi: "10.5281/zenodo.XXXXXXX"
+# TODO: when the ARVO abstract (or a preprint) is available, add it as preferred-citation.
+references:
+  - type: data
+    authors:
+      - family-names: "Kalpathy-Cramer"
+        given-names: "Jayashree"
+      - family-names: "Hoebel"
+        given-names: "Katharina"
+      - family-names: "Campbell"
+        given-names: "J. Peter"
+    title: "Leveraging Deep Learning to Infer Continuous Predictions from Ordinal Labels in Medical Imaging"
+    year: 2025
+    doi: "10.5281/zenodo.16586250"
+    publisher:
+      name: "Zenodo"
