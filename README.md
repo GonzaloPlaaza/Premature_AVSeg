@@ -152,9 +152,9 @@ p < 1e-8).
 ## Citation
 
 If you use this code or the annotations, please cite this repository (see `CITATION.cff`; GitHub shows a "Cite this repository"
-button) **and** the i-ROP dataset above, whose images the annotations refer to. A DOI of the archived release will be added here.
+button) **and** the i-ROP dataset above, whose images the annotations refer to. The archived releases are on Zenodo: [doi:10.5281/zenodo.24843599](https://doi.org/10.5281/zenodo.24843599) (all versions; `v1.0`: [10.5281/zenodo.24843600](https://doi.org/10.5281/zenodo.24843600)).
 
-<!-- TODO(authors): after the first tagged release add the Zenodo DOI; replace by the paper / preprint when available -->
+<!-- TODO(authors): replace by the paper / preprint when available -->
 
 ## License
 

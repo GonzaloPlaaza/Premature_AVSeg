@@ -32,7 +32,11 @@ authors:
     affiliation: "CIC biomaGUNE, Basque Research and Technology Alliance (BRTA), Donostia-San Sebastián, Spain; Ikerbasque, Basque Foundation for Science, Bilbao, Spain"
 repository-code: "https://github.com/GonzaloPlaaza/Premature_AVSeg"
 license: MIT
-# TODO: after the first tagged release add the Zenodo DOI:  doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.24843599"   # concept DOI: always resolves to the latest version
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24843600"
+    description: "Version v1.0"
 # TODO: when the ARVO abstract (or a preprint) is available, add it as preferred-citation.
 references:
   - type: data
